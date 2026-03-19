@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    overflow: hidden;
+}
+
+/* Front Page */
+.front {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #7E2A53, #143d59);
+    color: white;
+}
+
+.front button {
+    padding: 12px 25px;
+    border-radius: 25px;
+    border: none;
+    background: #ffcc00;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.front button:hover {
+    transform: scale(1.1);
+}
+
+/* Card Page */
+.cardPage {
+    display: none;
+    height: 100vh;
+    text-align: center;
+    color: white;
+    background: linear-gradient(135deg, #143d59, #000);
+    padding-top: 120px;
+}
+
+.cardPage h1 {
+    font-size: 40px;
+}
+
+.blessing {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+/* Typing */
+.typing {
+    font-size: 22px;
+    color: #ffcc00;
+    margin: 10px;
+}
+
+/* Name */
+.name {
+    position: absolute;
+    bottom: 60px;
+    width: 100%;
+    text-align: center;
+    font-size: 18px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 5px #fff; }
+    to { text-shadow: 0 0 20px #ffcc00; }
+}
+
+/* Canvas */
+canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+}
